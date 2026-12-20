@@ -1,57 +1,12 @@
 ﻿[
   {
-    "id": "wellness-guide",
-    "title": "Wellness Guide",
-    "description": "A self-care platform to track physical health, mental wellness, and daily routines like hydration, exercise, sleep, mood, and hobbies with reminders.",
-    "tech": ["HTML", "CSS", "JavaScript"],
-    "techStack": ["HTML", "CSS", "JavaScript"],
-    "github": "https://github.com/sathvikamoorthy-del/wellness-guide.git",
-    "links": { "github": "https://github.com/sathvikamoorthy-del/wellness-guide.git", "live": "" },
-    "image": "/images/projects/wellness-guide.png",
-    "featured": true
-  },
-  {
-    "id": "ojasa-finance-tracker",
-    "title": "Finance Tracker",
-    "description": "A personal finance tracker built as part of Ojasa. Helps users track income, expenses, budgets, and visualize spending patterns to manage money better.",
-    "tech": ["HTML", "CSS", "JavaScript", "DBMS"],
-    "techStack": ["HTML", "CSS", "JavaScript", "DBMS"],
-    "github": "https://github.com/sathvikamoorthy-del/ojasa-projects.git",
-    "links": { "github": "https://github.com/sathvikamoorthy-del/ojasa-projects.git", "live": "" },
-    "image": "/images/projects/finance-tracker.png",
-    "featured": true
-  },
-  {
-    "id": "rock-paper-scissor",
-    "title": "Rock Paper Scissor Game",
-    "description": "An interactive Rock Paper Scissor game with score tracking and responsive UI. Built to practice JavaScript logic and DOM manipulation.",
-    "tech": ["HTML", "CSS", "JavaScript"],
-    "techStack": ["HTML", "CSS", "JavaScript"],
-    "github": "https://github.com/sathvikamoorthy-del/Rock-paper-scissor-project.git",
-    "links": { "github": "https://github.com/sathvikamoorthy-del/Rock-paper-scissor-project.git", "live": "" },
-    "image": "/images/projects/rock-paper-scissor.png",
-    "featured": true
-  },
-  {
-    "id": "weather-app",
-    "title": "Weather App",
-    "description": "A simple weather app that shows current weather conditions using OpenWeather API. Displays temperature, humidity, and weather status based on city search.",
-    "tech": ["HTML", "CSS", "JavaScript", "OpenWeather API"],
-    "techStack": ["HTML", "CSS", "JavaScript", "OpenWeather API"],
-    "github": "https://github.com/sathvikamoorthy-del/weather-app.git",
-    "links": { "github": "https://github.com/sathvikamoorthy-del/weather-app.git", "live": "" },
-    "image": "/images/projects/weather-app.png",
-    "featured": true
-  },
-  {
-    "id": "ai-study-buddy",
-    "title": "AI Study Buddy",
-    "description": "AI-powered study companion that helps students with doubts, summarizes notes, and creates study plans. Built with React frontend and Python FastAPI backend.",
-    "tech": ["React", "Vite", "Python", "FastAPI", "AI"],
-    "techStack": ["React", "Vite", "Python", "FastAPI", "AI"],
-    "github": "https://github.com/sathvikamoorthy-del/ai-study-buddy.git",
-    "links": { "github": "https://github.com/sathvikamoorthy-del/ai-study-buddy.git", "live": "" },
-    "image": "/images/projects/ai-study-buddy.png",
+    "id": "quick-expenses-notes",
+    "title": "Quick Expense Notes",
+    "description": "A full-stack expense tracker where you type short codes like 'SWG 390 yd' or plain sentences like 'medicines 450 at apollo' and the app expands them into merchant, category, amount and date. AI (Gemini) reads plain sentences, with a code-form fallback when AI is unavailable. Includes sign-in, saved entries and a monthly summary. Deployed with Docker, monitored with Sentry, 386 automated tests. First load may take about a minute (free hosting).",
+    "tech": ["React", "TypeScript", "Vite", "Chakra UI", "Python", "FastAPI", "SQLite", "Gemini API", "Docker", "Sentry"],
+    "repoUrl": "https://github.com/sathvikamoorthy-del/quick-expense-notes",
+    "liveUrl": "https://quick-expense-notes.web.app",
+    "imageUrl": "/images/projects/quick-expenses.png",
     "featured": true
   },
   {
@@ -59,24 +14,53 @@
     "title": "My Guide",
     "description": "A full-stack guide app built with React and a Node.js API (TypeScript). Signed-in users get a free query balance and can report incorrect, outdated or incomplete answers and sources. Built with a requirements-to-tests workflow.",
     "tech": ["React", "TypeScript", "Vite", "Node.js", "Chakra UI", "Jest"],
-    "techStack": ["React", "TypeScript", "Vite", "Node.js", "Chakra UI", "Jest"],
-    "github": "https://github.com/sathvikamoorthy-del/My_guide-",
-    "links": { "github": "https://github.com/sathvikamoorthy-del/My_guide-", "live": "" },
-    "image": "/images/projects/my-guide.png",
+    "repoUrl": "https://github.com/sathvikamoorthy-del/My_guide-",
+    "imageUrl": "/images/projects/my-guide.png",
     "featured": true
   },
   {
-        "id": "quick-expenses-notes",
-        "title": "Quick Expenses Notes",
-        "description": "A simple and fast expense tracker to add daily expenses, view total spending, and manage notes. Built with React and local storage for quick access without login.",
-        "tech": ["React", "JavaScript", "Vite", "CSS", "Local Storage"],
-        "techStack": ["React", "JavaScript", "Vite", "CSS", "Local Storage"],
-        "github": "https://github.com/sathvikamoorthy-del/Quick-Expenses-Notes",
-        "links": {
-            "github": "https://github.com/sathvikamoorthy-del/Quick-Expenses-Notes",
-            "live": ""
-        },
-        "image": "/images/projects/quick-expenses.png",
-        "featured": true
-    }
+    "id": "ai-study-buddy",
+    "title": "AI Study Buddy",
+    "description": "AI-powered study companion that helps students with doubts, summarizes notes, and creates study plans. Built with React frontend and Python FastAPI backend.",
+    "tech": ["React", "Vite", "Python", "FastAPI", "AI"],
+    "repoUrl": "https://github.com/sathvikamoorthy-del/ai-study-buddy",
+    "imageUrl": "/images/projects/ai-study-buddy.png",
+    "featured": true
+  },
+  {
+    "id": "wellness-guide",
+    "title": "Wellness Guide",
+    "description": "A self-care platform to track physical health, mental wellness, and daily routines like hydration, exercise, sleep, mood, and hobbies with reminders.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "repoUrl": "https://github.com/sathvikamoorthy-del/wellness-guide",
+    "imageUrl": "/images/projects/wellness-guide.png",
+    "featured": true
+  },
+  {
+    "id": "ojasa-finance-tracker",
+    "title": "Finance Tracker",
+    "description": "A personal finance tracker built as part of Ojasa. Helps users track income, expenses, budgets, and visualize spending patterns to manage money better.",
+    "tech": ["HTML", "CSS", "JavaScript", "DBMS"],
+    "repoUrl": "https://github.com/sathvikamoorthy-del/ojasa-projects",
+    "imageUrl": "/images/projects/finance-tracker.png",
+    "featured": true
+  },
+  {
+    "id": "rock-paper-scissor",
+    "title": "Rock Paper Scissor Game",
+    "description": "An interactive Rock Paper Scissor game with score tracking and responsive UI. Built to practice JavaScript logic and DOM manipulation.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "repoUrl": "https://github.com/sathvikamoorthy-del/Rock-paper-scissor-project",
+    "imageUrl": "/images/projects/rock-paper-scissor.png",
+    "featured": true
+  },
+  {
+    "id": "weather-app",
+    "title": "Weather App",
+    "description": "A simple weather app that shows current weather conditions using OpenWeather API. Displays temperature, humidity, and weather status based on city search.",
+    "tech": ["HTML", "CSS", "JavaScript", "OpenWeather API"],
+    "repoUrl": "https://github.com/sathvikamoorthy-del/weather-app",
+    "imageUrl": "/images/projects/weather-app.png",
+    "featured": true
+  }
 ]
